@@ -10,7 +10,7 @@ const EMAIL_RE = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i
 const PHONE_RE = /(\+?\s?\d[\d\s().-]{6,}\d)/
 const LINKEDIN_RE = /linkedin\.com\/in\/([A-Za-z0-9_-]+)/i
 const BULLET_RE = /^[•▪·‣◦*]\s+|^[-–]\s+/
-// City after a postal code, e.g. "…, 10553 Berlin" → "Berlin".
+// City after a postal code, e.g. "…, 10115 Berlin" → "Berlin".
 const POSTAL_CITY_RE = /\b\d{4,5}\s+([A-Z][a-zA-Z.'-]+(?:\s[A-Z][a-zA-Z.'-]+)?)\s*$/
 
 const ROLE_WORDS =
@@ -111,7 +111,7 @@ export function heuristicParse(text: string): { resume: Resume; filled: string[]
   }
 
   // Location — a "City, Country" line, or the city after a postal code in an
-  // address line (e.g. "…, 10553 Berlin").
+  // address line (e.g. "…, 10115 Berlin").
   for (const l of head) {
     if (SECTION_HEADING.test(l)) continue
     let city: string | undefined
