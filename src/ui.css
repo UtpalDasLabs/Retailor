@@ -942,6 +942,9 @@ select {
   color: var(--muted);
   font-size: 13px;
 }
+.app-footer p { margin: 0; }
+.legal-links { display: flex; justify-content: center; gap: 24px; margin-top: 12px; }
+.legal-links a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
 .toast {
   position: fixed;
   left: 50%;

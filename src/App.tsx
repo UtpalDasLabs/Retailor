@@ -288,8 +288,11 @@ export function App() {
       </main>
 
       <footer className="app-footer">
-        100% in your browser — your CV, photo, and edits never leave this device. Open source, MIT
-        licensed.
+        <p>100% in your browser — your CV, photo, and edits never leave this device. Open source, MIT licensed.</p>
+        <nav aria-label="Legal and privacy" className="legal-links">
+          <a href="https://utpaldas.com/privacy">Privacy</a>
+          <a href="https://utpaldas.com/impressum">Impressum</a>
+        </nav>
       </footer>
 
       {toast && (
